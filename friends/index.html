@@ -437,7 +437,7 @@
   /* 01 影像版式：三道斜切影像底图 + 工具图标簇（仅桌面；手机端保持原样） */
   .adv-bg{display:none}
   .app-ghosts{display:none}
-  @media(min-width:821px){
+  @media all{
     .adv-card{position:relative;overflow:hidden;isolation:isolate}
     .adv-bg{display:grid;position:absolute;inset:-14% -8%;z-index:0;
       grid-template-rows:repeat(3,1fr);transform:skewY(-10deg);opacity:.18;
@@ -474,7 +474,7 @@
     .adv-bg .shot,.app-ghosts .ghost{animation:none!important}
   }
   .sk-bg,.sk-obs{display:none}
-  @media(min-width:821px){
+  @media all{
     .card.skill{position:relative;overflow:hidden;isolation:isolate;min-height:212px;display:flex;flex-direction:column;justify-content:center}
     .sk-bg{display:grid;position:absolute;inset:-16% -8%;z-index:0;transform:skewY(-7deg);opacity:.12;
       pointer-events:none;filter:saturate(.95) contrast(1.06)}
@@ -540,7 +540,7 @@
   .skill h4{font-size:17px;font-weight:600;margin-bottom:8px}
   .skill p{color:var(--muted);font-size:14px;line-height:1.65}
 
-  /* ===== 04 工业工程与视听科学拆解 ===== */
+  /* ===== 04 影像工程与视听制作拆解 ===== */
   .eng-list{display:flex;flex-direction:column;gap:20px}
   .eng-row{
     display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:center;
@@ -868,9 +868,11 @@
   <header class="hero" id="top">
     <div class="eyebrow">作品呈现</div>
     <h1>BERRY</h1>
-    <div class="role">商业影像导演 · 资深商业摄影主管 · 视觉工程专家</div>
+    <div class="role">视觉制作负责人 · AIGC影像创作</div>
+    <div class="meta">6年影像相关经验｜大专学历｜动漫制作技术专业｜广东深圳</div>
     <div class="links">
       <a href="#" id="openEmail">发邮件 ›</a>
+      <a href="resume-v2.pdf" download>下载 PDF ›</a>
     </div>
     <!-- 极简竖线分隔导航 -->
     <nav class="hero-nav">
@@ -979,23 +981,23 @@
         <div class="card skill">
           <div class="sk-bg n1 sk-live" aria-hidden="true"><div class="shot s1"></div></div>
           <img class="sk-obs" src="icons/obs.svg" alt="" aria-hidden="true">
-          <h4>工业级直播推流架构</h4>
+          <h4>直播视觉系统与技术应用</h4>
 </div>
         <div class="card skill">
           <div class="sk-bg n3 sk-ai" aria-hidden="true"><div class="shot s1"></div><div class="shot s2"></div><div class="shot s3"></div></div>
-          <h4>前沿 AIGC 生产力工作流</h4>
+          <h4>AIGC影像制作与工作流</h4>
 </div>
       </div>
     </div>
   </section>
 
-  <!-- 04 工业工程与视听科学拆解（极深墨黛） -->
+  <!-- 04 影像工程与视听制作拆解（极深墨黛） -->
   <section id="works" class="band band-04" data-nav="works">
     <div class="band-inner">
       <div class="sec-head reveal">
         <div class="eyebrow">04</div>
-        <h2>工业工程与视听科学拆解</h2>
-        <p class="lead">不谈感觉，只谈标准：色彩科学与工业制片流的工程级落地。</p>
+        <h2>影像工程与视听制作拆解</h2>
+        <p class="lead">从摄影光学、色彩管理到AI影像制作，展示影像创作中的技术应用、视觉判断与制作方法。</p>
       </div>
       <div class="eng-list">
 
@@ -1007,8 +1009,8 @@
           </div>
           <div class="eng-text">
             <div class="eng-tag">拆解 01</div>
-            <h3>达芬奇色彩科学与光学标准</h3>
-            <p>严格执行 <b>180 度快门开角</b>与光学真实动态模糊规范；<b>ACES / Rec.709</b> 色彩空间全流程管理；柯达胶片<b>高光滚降</b>与黑位密度控制，以波形 / 矢量 / RGB Parade 三重视波器量化校准，杜绝死白与断层。</p>
+            <h3>DaVinci Resolve色彩管理与影像质感</h3>
+            <p>结合实际影像素材，通过DaVinci Resolve进行色彩空间管理、曝光与影调控制、黑位密度及高光层次调整。利用波形图、矢量示波器与RGB Parade辅助判断画面状态，在保持画面细节的同时，控制整体色彩关系与视觉质感。</p>
           </div>
         </article>
 
@@ -1016,12 +1018,12 @@
           <div class="eng-shot">
             <!-- 插槽 2：待替换为真实制片架构图 -->
             <img src="eng-02.jpg" alt="多模态资产一致性工业制片流">
-            <span class="shot-cap">PIPELINE · MULTI-MODAL ASSET CONSISTENCY</span>
+            <span class="shot-cap">AIGC · ASSET &amp; SHOT WORKFLOW</span>
           </div>
           <div class="eng-text">
             <div class="eng-tag">拆解 02</div>
-            <h3>多模态资产一致性与工业制片流</h3>
-            <p>前期概念分镜 ➔ <b>多模态角色锁模</b> ➔ <b>动力学时序控制</b> ➔ <b>达芬奇二次母带精修</b> 的完整闭环：以资产锁模抑制形象漂移、以时序调度控制算力与返工率，实现低成本、高质感的标准化工业交付。</p>
+            <h3>AIGC角色资产管理与镜头制作流程</h3>
+            <p>从前期视觉设定与参考图整理开始，建立角色、场景及道具的视觉参考体系。结合ComfyUI与AI视频生成工具进行角色一致性控制、镜头拆解、首帧设计及分段生成，并通过后期剪辑、调色和声音整合，完成从视觉构思到最终成片的制作流程。</p>
           </div>
         </article>
 
