@@ -612,37 +612,6 @@
   .modal-close:hover{background:rgba(45,212,191,.28);border-color:rgba(45,212,191,.7)}
   body.locked{overflow:hidden}
 
-  /* ===== 开场欢迎卡 ===== */
-  .intro-gate{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:24px;transition:opacity .7s ease}
-  .intro-gate.hide{opacity:0;pointer-events:none}
-  .gate-veil{
-    position:absolute;inset:0;
-    background:
-      radial-gradient(90% 70% at 50% 45%, rgba(255,255,255,.06), transparent 60%),
-      rgba(3,4,6,.76);
-    -webkit-backdrop-filter:blur(20px) saturate(120%);backdrop-filter:blur(20px) saturate(120%);
-  }
-  .gate-card{
-    position:relative;padding:36px 44px 32px;border-radius:20px;text-align:center;
-    background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.02));
-    border:1px solid rgba(255,255,255,.14);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 40px 90px -30px rgba(0,0,0,.95),0 0 70px rgba(45,212,191,.08);
-    -webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);
-    animation:gateIn .85s cubic-bezier(.16,.84,.28,1) both;
-  }
-  @keyframes gateIn{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
-  .gate-kicker{font-size:10px;letter-spacing:.34em;color:rgba(45,212,191,.82);margin-bottom:16px}
-  .gate-text{font-size:clamp(16px,2vw,19px);font-weight:600;letter-spacing:.08em;color:#f2f3f5}
-  .gate-line{width:46px;height:1px;margin:18px auto 0;background:linear-gradient(90deg,transparent,rgba(45,212,191,.7),transparent)}
-  .gate-close{
-    position:absolute;right:12px;top:12px;width:30px;height:30px;border-radius:50%;
-    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);
-    color:#dfe2e7;font-size:15px;line-height:1;cursor:pointer;display:grid;place-items:center;
-    transition:background .3s,border-color .3s,color .3s,transform .3s;
-  }
-  .gate-close:hover{background:rgba(45,212,191,.2);border-color:rgba(45,212,191,.65);color:#fff;transform:rotate(90deg)}
-  body.gated{overflow:hidden}
-
   /* ===== 侧边导航（章节跳转 + 回到顶部） ===== */
   .side-rail{
     position:fixed;left:clamp(8px,calc((100vw - 1080px)/2 - 22px),40px);
@@ -676,12 +645,12 @@
   }
   .rail-top:hover{transform:translateY(-3px);color:#fff;border-color:rgba(45,212,191,.72);box-shadow:0 0 20px rgba(45,212,191,.42)}
 
-  /* ===== 卡片底部缓慢流动的细线（开场卡 / 联系卡共用） ===== */
-  .gate-card::before,.contact-card::before{
+  /* ===== 联系卡底部缓慢流动的细线 ===== */
+  .contact-card::before{
     content:"";position:absolute;left:20px;right:20px;bottom:13px;height:1px;
     background:rgba(255,255,255,.07);pointer-events:none;
   }
-  .gate-card::after,.contact-card::after{
+  .contact-card::after{
     content:"";position:absolute;left:20px;right:20px;bottom:13px;height:1px;pointer-events:none;
     background:linear-gradient(90deg,transparent,rgba(45,212,191,.75),transparent);
     background-size:38% 100%;background-repeat:no-repeat;
@@ -838,7 +807,6 @@
     .rail-item .dot{width:7px;height:7px}
     .rail-item .lab{display:none}
     .rail-top{width:42px;height:42px;left:0;font-size:15px}
-    .gate-card{padding:30px 24px 26px}
     .contact-card{padding:34px 26px 32px;border-radius:18px}
     .cc-avatar{width:84px;height:84px;margin-bottom:26px}
     .cc-name{font-size:30px}
@@ -880,17 +848,6 @@
 </style>
 </head>
 <body>
-
-  <!-- 开场欢迎卡（点 × / 点背景 / Esc 关闭后进入） -->
-  <div class="intro-gate" id="introGate">
-    <div class="gate-veil"></div>
-    <div class="gate-card" role="dialog" aria-modal="true" aria-label="欢迎">
-      <button class="gate-close" aria-label="关闭">×</button>
-      <div class="gate-kicker">BERRY · PORTFOLIO</div>
-      <p class="gate-text">亲爱的，请您随便参观~</p>
-      <div class="gate-line"></div>
-    </div>
-  </div>
 
   <nav class="nav">
     <div class="inner">
@@ -1284,23 +1241,6 @@
     });
   },{rootMargin:'-45% 0px -50% 0px'});
   sections.forEach(s=>obs.observe(s));
-
-  /* 开场欢迎卡：点 × / 点背景 / Esc 关闭后进入 */
-  (function(){
-    const gate=document.getElementById('introGate');
-    if(!gate) return;
-    document.body.classList.add('gated');
-    let closed=false;
-    function close(){
-      if(closed) return; closed=true;
-      gate.classList.add('hide');
-      document.body.classList.remove('gated');
-      setTimeout(()=>{ gate.style.display='none'; }, 760);
-    }
-    gate.querySelector('.gate-close').addEventListener('click',close);
-    gate.querySelector('.gate-veil').addEventListener('click',close);
-    document.addEventListener('keydown',e=>{ if(e.key==='Escape') close(); });
-  })();
 
   /* 主视觉 3D 视差：鼠标轻移 → 画面轻微透视倾斜 + 位移；
      前景（播放键 / 玻璃标签 / 大字）随鼠标小幅同向移动，形成纵深。幅度刻意压得很小。 */
