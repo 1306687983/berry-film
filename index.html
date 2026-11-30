@@ -437,7 +437,7 @@
   /* 01 核心优势：三道斜切影像底图 + 工具图标簇（仅桌面；手机端保持原样） */
   .adv-bg{display:none}
   .app-ghosts{display:none}
-  @media(min-width:821px){
+  @media all{
     .adv-card{position:relative;overflow:hidden;isolation:isolate}
     .adv-bg{display:grid;position:absolute;inset:-14% -8%;z-index:0;
       grid-template-rows:repeat(3,1fr);transform:skewY(-10deg);opacity:.18;
@@ -474,7 +474,7 @@
     .adv-bg .shot,.app-ghosts .ghost{animation:none!important}
   }
   .sk-bg,.sk-obs{display:none}
-  @media(min-width:821px){
+  @media all{
     .card.skill{position:relative;overflow:hidden;isolation:isolate;min-height:212px;display:flex;flex-direction:column;justify-content:center}
     .sk-bg{display:grid;position:absolute;inset:-16% -8%;z-index:0;transform:skewY(-7deg);opacity:.12;
       pointer-events:none;filter:saturate(.95) contrast(1.06)}
@@ -540,7 +540,7 @@
   .skill h4{font-size:17px;font-weight:600;margin-bottom:8px}
   .skill p{color:var(--muted);font-size:14px;line-height:1.65}
 
-  /* ===== 04 工业工程与视听科学拆解 ===== */
+  /* ===== 04 影像工程与视听制作拆解 ===== */
   .eng-list{display:flex;flex-direction:column;gap:20px}
   .eng-row{
     display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:center;
@@ -870,8 +870,8 @@
   <header class="hero" id="top">
     <div class="eyebrow">个人简介</div>
     <h1>BERRY</h1>
-    <div class="role">商业影像导演 · 资深商业摄影主管 · 视觉工程专家</div>
-    <div class="meta"><span id="age">26</span> 岁 ｜ 广东深圳 ｜ 6 年经验 ｜ 艺术科班（动漫制作技术）</div>
+    <div class="role">视觉制作负责人 · AIGC影像创作</div>
+    <div class="meta">6年影像相关经验｜大专学历｜动漫制作技术专业｜广东深圳</div>
     <div class="links">
       <a href="#" id="openEmail">发邮件 ›</a>
       <a href="resume-v2.pdf" download>下载 PDF ›</a>
@@ -972,31 +972,35 @@
       <div class="sec-head reveal">
         <div class="eyebrow">01</div>
         <h2>核心优势</h2>
-        <p class="lead">艺术科班出身，全链路实操闭环能力。</p>
+        <p class="lead">具备传统商业影像制作基础与AIGC影像创作能力，能够参与从前期视觉构思到后期制作交付的完整流程。</p>
       </div>
       <div class="intro-grid reveal">
         <div class="card adv-card">
           <div class="adv-bg" aria-hidden="true"><div class="shot s1"></div><div class="shot s2"></div><div class="shot s3"></div></div>
           <ul class="adv-list">
             <li>
-              <span class="k">【工业级全栈交付】</span>
-              <p><b>艺术科班出身</b>，打通“电影镜头语言 + 达芬奇色彩科学 + 工业拟音 + 前沿 AIGC”<b>全链路实操闭环</b>。</p>
+              <span class="k">01｜商业影像与视觉表达</span>
+              <p>拥有商业产品、珠宝静物、人物及空间摄影经验，熟悉摄影构图、镜头语言、现场布光与画面质感控制，能够根据项目需求制定视觉表现方向。</p>
             </li>
             <li>
-              <span class="k">【长线资产绝对把控】</span>
-              <p>主导全案 <b>50 秒电影概念预告片《海渊之子》</b>，攻克<b>多角色与生物资产一致性锁模、物理流体动力学</b>等行业死穴。</p>
+              <span class="k">02｜影像后期与色彩控制</span>
+              <p>具备视频剪辑、DaVinci Resolve调色及声音后期制作经验，熟悉影调控制、色彩统一、声音设计与最终成片交付。</p>
             </li>
             <li>
-              <span class="k">【商业工程实战背书】</span>
-              <p>独立操盘单场<b>千万级 GMV 直播间多机位推流与底层容灾</b>，精通<b>黄金、玉石与 3C 奢品微距控光</b>，兼具顶级审美与商业转化力。</p>
+              <span class="k">03｜AIGC影像创作与制作</span>
+              <p>将传统摄影与影视制作经验应用于AI影像创作，能够完成创意构思、视觉设定、角色与场景资产管理、镜头规划、AI视频生成及后期整合。</p>
+            </li>
+            <li>
+              <span class="k">04｜商业项目与技术实践</span>
+              <p>具备商业摄影项目及大型直播视觉系统搭建经验，参与单场GMV 1000万+直播项目的视觉系统搭建与技术保障，兼顾画面质量与现场执行。</p>
             </li>
           </ul>
         </div>
         <div class="card kw-card">
           <div class="kw-head">能力关键词</div>
           <div class="kw">
-            <span>商业影像</span><span>电影级布光</span><span>达芬奇调色</span>
-            <span>AIGC 视效</span><span>直播推流</span><span>微距珠宝摄影</span>
+            <span>商业摄影</span><span>视觉策划</span><span>镜头语言</span><span>DaVinci Resolve</span>
+            <span>AIGC影像</span><span>ComfyUI</span><span>角色资产管理</span><span>色彩管理</span>
           </div>
           <div class="app-ghosts" aria-hidden="true">
             <img class="ghost g1" src="icons/camera.svg" alt="">
@@ -1015,36 +1019,41 @@
       <div class="sec-head reveal">
         <div class="eyebrow">02</div>
         <h2>工作经历</h2>
-        <p class="lead">从珠宝微距到千万级直播间的影像工程实践。</p>
+        <p class="lead">从珠宝微距到商业直播的影像制作与技术实践。</p>
       </div>
-      <!-- 时间线：由远及近，从左向右递进 -->
+      <!-- 时间线：由近及远，最新工作在最前 -->
       <div class="grid cols-3 reveal jobs-grid">
         <div class="card job">
-          <div class="job-time"><span class="dot"></span>2021.02 — 2022.06<em>1 年 4 个月</em></div>
-          <div class="role">商业摄影师 / 后期制作</div>
-          <div class="meta">深圳市女王空间装饰有限公司</div>
-          <ul>
-            <li>负责产品商业拍摄、全案平面修图与多媒体视频包装，独立产出高精修图 200+ 组。</li>
-            <li>规范了早期拍摄物料流转标准。</li>
-          </ul>
-        </div>
-        <div class="card job">
-          <div class="job-time"><span class="dot"></span>2022.07 — 2023.05<em>10 个月</em></div>
-          <div class="role">资深商业摄影 / 空间视觉设计师</div>
-          <div class="meta">深圳市艾布之家装饰艺术设计有限公司</div>
-          <ul>
-            <li>负责高端艺术软装、家具及工程样板间全案商业拍摄与精修，作品多次作为核心主视觉用于行业展会。</li>
-            <li>全案负责品牌宣发短视频分镜策划、灯光搭建、机位调度与后期，成片交付周期缩短 40%。</li>
-          </ul>
-        </div>
-        <div class="card job">
-          <div class="job-time"><span class="dot"></span>2023.05 — 至今<em>3 年 5 个月</em></div>
+          <div class="job-time"><span class="dot"></span>2023.05 — 至今</div>
           <div class="role">商业摄影主管 / 直播视觉工程负责人</div>
           <div class="meta">深圳市佐卡伊电子商务有限公司</div>
           <ul>
-            <li>主导黄金、翡翠、和田玉及 3C 静物微距大片与佩戴模特视频拍摄，建立标准化柔光矩阵与吸光光路。</li>
-            <li>主导核心直播间微单多机位推流升级，保障单场 GMV 1000 万+ 大促，连续开播 12 小时零掉帧零断流。</li>
-            <li>建立达芬奇工业级调色 SOP，定制专属胶片 LUT，色差退换货率下降约 30%。</li>
+            <li>负责黄金、翡翠、和田玉及3C产品的商业摄影、静物微距拍摄与模特佩戴视频制作。</li>
+            <li>根据不同产品材质和视觉需求制定布光方案，控制产品质感、画面构图与视觉呈现。</li>
+            <li>参与核心直播间微单多机位视觉系统升级，负责采集卡、OBS、灯光及相关设备调试。</li>
+            <li>参与单场GMV 1000万+大促直播项目，负责直播间视觉系统搭建、设备调试及直播期间技术监控，保障连续开播12小时以上。</li>
+            <li>参与视频后期制作与调色标准优化，负责画面色彩统一及声音后期处理。</li>
+          </ul>
+        </div>
+        <div class="card job">
+          <div class="job-time"><span class="dot"></span>2022.07 — 2023.05</div>
+          <div class="role">资深商业摄影 / 空间视觉设计师</div>
+          <div class="meta">深圳市艾布之家装饰艺术设计有限公司</div>
+          <ul>
+            <li>负责高端艺术软装、家具及工程样板间的商业拍摄与后期精修。</li>
+            <li>根据空间环境、光线条件及建筑结构制定拍摄方案，控制空间透视、光影层次与整体画面质感。</li>
+            <li>参与品牌宣传短视频的分镜策划、灯光布置、机位规划、剪辑及调色。</li>
+            <li>参与商业影像项目的视觉呈现与交付，作品用于品牌展示及相关展会视觉应用。</li>
+          </ul>
+        </div>
+        <div class="card job">
+          <div class="job-time"><span class="dot"></span>2021.02 — 2022.06</div>
+          <div class="role">商业摄影师 / 后期制作</div>
+          <div class="meta">深圳市女王空间装饰有限公司</div>
+          <ul>
+            <li>负责产品商业摄影、平面图片精修及多媒体视频包装。</li>
+            <li>独立完成200余组高精度图片精修工作。</li>
+            <li>参与拍摄素材整理及后期制作流程规范，保证图片与视频素材的交付质量。</li>
           </ul>
         </div>
       </div>
@@ -1057,41 +1066,41 @@
       <div class="sec-head reveal">
         <div class="eyebrow">03</div>
         <h2>专业技能体系</h2>
-        <p class="lead">拍摄、调色、推流、AIGC 四条主线。</p>
+        <p class="lead">拍摄、后期、影像技术与AIGC四个方向的综合实践能力。</p>
       </div>
       <div class="grid cols-2 reveal">
         <div class="card skill">
           <div class="sk-bg n3 sk-photo" aria-hidden="true"><div class="shot s1"></div><div class="shot s2"></div><div class="shot s3"></div></div>
           <h4>商业摄影与视听镜头</h4>
-          <p>精通微单电影机系统、专业电影级布光矩阵、移动滑轨与稳定器调度、大疆航拍、LOG 灰片拍摄；深谙 180 度快门角与运动模糊控制规范。</p>
+          <p>熟悉微单摄影系统、商业产品摄影、静物微距、空间摄影及人物拍摄。具备现场布光、构图设计、镜头选择与拍摄执行经验，熟悉滑轨、稳定器及航拍设备的使用，并理解LOG素材、180度快门角与运动模糊之间的关系。</p>
         </div>
         <div class="card skill">
           <div class="sk-bg n2 sk-edit" aria-hidden="true"><div class="shot s1"></div><div class="shot s2"></div></div>
           <h4>后期剪辑与调色工程</h4>
-          <p>精通达芬奇（DaVinci Resolve）工业级调色与胶片质感还原、Au 多轨空间拟音与环境层叠音效设计，具备极佳的剪辑卡点与视听叙事直觉。</p>
+          <p>熟悉DaVinci Resolve视频剪辑与专业调色流程，具备画面色彩统一、影调控制及胶片质感处理经验。熟悉Adobe Audition多轨声音编辑、环境音效处理与声音层次设计，能够独立完成视频后期整合。</p>
         </div>
         <div class="card skill">
           <div class="sk-bg n1 sk-live" aria-hidden="true"><div class="shot s1"></div></div>
           <img class="sk-obs" src="icons/obs.svg" alt="" aria-hidden="true">
-          <h4>工业级直播推流架构</h4>
-          <p>微单多机位采集卡底层硬件排障、双开 OBS 推流、低延迟美颜系统及现场专业色准校准，深度杜绝发热、断流与掉帧事故。</p>
+          <h4>直播视觉系统与技术应用</h4>
+          <p>具备微单多机位直播系统搭建与调试经验，熟悉视频采集卡、OBS多路推流、直播灯光及现场设备排障，能够根据直播需求进行画面、设备与信号链路的配置和维护。</p>
         </div>
         <div class="card skill">
           <div class="sk-bg n3 sk-ai" aria-hidden="true"><div class="shot s1"></div><div class="shot s2"></div><div class="shot s3"></div></div>
-          <h4>前沿 AIGC 生产力工作流</h4>
-          <p>熟练运用商业级视频模型与 ComfyUI 节点式工作流，精通多参考资产绑定、分秒级镜头时序调度、物理动力学把控与 4K 超分辨率修复。</p>
+          <h4>AIGC影像制作与工作流</h4>
+          <p>熟悉ComfyUI节点式工作流及多种AI图像、视频生成工具。具备参考图管理、角色与场景资产控制、镜头拆解、首帧设计及分段视频生成经验，并能够结合后期剪辑、调色与声音制作完成影像交付。</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 04 工业工程与视听科学拆解（极深墨黛） -->
+  <!-- 04 影像工程与视听制作拆解（极深墨黛） -->
   <section id="works" class="band band-04" data-nav="works">
     <div class="band-inner">
       <div class="sec-head reveal">
         <div class="eyebrow">04</div>
-        <h2>工业工程与视听科学拆解</h2>
-        <p class="lead">不谈感觉，只谈标准：色彩科学与工业制片流的工程级落地。</p>
+        <h2>影像工程与视听制作拆解</h2>
+        <p class="lead">从摄影光学、色彩管理到AI影像制作，展示影像创作中的技术应用、视觉判断与制作方法。</p>
       </div>
       <div class="eng-list">
 
@@ -1103,8 +1112,8 @@
           </div>
           <div class="eng-text">
             <div class="eng-tag">拆解 01</div>
-            <h3>达芬奇色彩科学与光学标准</h3>
-            <p>严格执行 <b>180 度快门开角</b>与光学真实动态模糊规范；<b>ACES / Rec.709</b> 色彩空间全流程管理；柯达胶片<b>高光滚降</b>与黑位密度控制，以波形 / 矢量 / RGB Parade 三重视波器量化校准，杜绝死白与断层。</p>
+            <h3>DaVinci Resolve色彩管理与影像质感</h3>
+            <p>结合实际影像素材，通过DaVinci Resolve进行色彩空间管理、曝光与影调控制、黑位密度及高光层次调整。利用波形图、矢量示波器与RGB Parade辅助判断画面状态，在保持画面细节的同时，控制整体色彩关系与视觉质感。</p>
           </div>
         </article>
 
@@ -1112,12 +1121,12 @@
           <div class="eng-shot">
             <!-- 插槽 2：待替换为真实制片架构图 -->
             <img src="eng-02.jpg" alt="多模态资产一致性工业制片流">
-            <span class="shot-cap">PIPELINE · MULTI-MODAL ASSET CONSISTENCY</span>
+            <span class="shot-cap">AIGC · ASSET &amp; SHOT WORKFLOW</span>
           </div>
           <div class="eng-text">
             <div class="eng-tag">拆解 02</div>
-            <h3>多模态资产一致性与工业制片流</h3>
-            <p>前期概念分镜 ➔ <b>多模态角色锁模</b> ➔ <b>动力学时序控制</b> ➔ <b>达芬奇二次母带精修</b> 的完整闭环：以资产锁模抑制形象漂移、以时序调度控制算力与返工率，实现低成本、高质感的标准化工业交付。</p>
+            <h3>AIGC角色资产管理与镜头制作流程</h3>
+            <p>从前期视觉设定与参考图整理开始，建立角色、场景及道具的视觉参考体系。结合ComfyUI与AI视频生成工具进行角色一致性控制、镜头拆解、首帧设计及分段生成，并通过后期剪辑、调色和声音整合，完成从视觉构思到最终成片的制作流程。</p>
           </div>
         </article>
 
